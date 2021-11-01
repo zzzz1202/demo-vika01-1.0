@@ -1,7 +1,7 @@
 {
   "name": "01.初识 Vika维格表",
-  "description": "",
-  "version": "4.0.3",
+  "description": "工具类课程演示",
+  "version": "1.0.0",
   "main": "main",
   "input": "src",
   "output": "out",
